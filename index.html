@@ -1,14 +1,25 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AlttabCorp - Consultoria em TI especializada em documentação técnica, levantamento de requisitos e geração de low tickets.">
+    <meta name="description"
+        content="AlttabCorp - Consultoria em TI especializada em documentação técnica, levantamento de requisitos e geração de low tickets.">
     <title>AlttabCorp | Consultoria em TI • Documentação • Low Ticket</title>
-    
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="alternate icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="assets/logos/alttabcorp-main.png">
+
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Vis.js Network Library -->
+    <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
 </head>
+
 <body>
     <!-- Header -->
     <header id="header">
@@ -31,7 +42,7 @@
         <div class="hero-content">
             <h1>
                 AlttabCorp<br>
-                <span class="gradient-text">Consultoria em TI • Documentação • Low Ticket</span>
+                <span class="gradient-text">Consultoria em TI </span>
             </h1>
             <p>
                 Especialistas em organização de projetos, documentação técnica e levantamento de requisitos.
@@ -48,40 +59,51 @@
         <div class="about-container">
             <div class="about-content">
                 <span class="section-tag">Quem Somos</span>
-                <h2>AlttabCorp <span class="gradient-text">Consultoria em TI</span></h2>
+                <h2>AlttabCorp <span class="gradient-text">Ecossistema Tecnológico Integrado</span></h2>
                 <p>
-                    Consultoria em organização de projetos, documentação técnica e low tickets.
+                    A <strong>AlttabCorp</strong> é um ecossistema tecnológico que conecta expertise em consultoria,
+                    desenvolvimento e inovação digital.
+                    Atuamos com metodologias ágeis e foco em qualidade, oferecendo soluções personalizadas que vão desde
+                    o levantamento
+                    de requisitos e documentação técnica até o desenvolvimento completo de software e prototipagem 3D.
                 </p>
-                <div class="about-stats">
-                    <div class="stat-item">
-                        <h3 class="gradient-text">Consultoria</h3>
-                        <p>em TI</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3 class="gradient-text">Documentação</h3>
-                        <p>Técnica</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3 class="gradient-text">Low Ticket</h3>
-                        <p>Geração</p>
-                    </div>
-                </div>
+                <p style="margin-top: 20px;">
+                    Nossa estrutura organizacional integra duas frentes principais: a <strong>AlttabCorp</strong>,
+                    focada em consultoria de TI,
+                    desenvolvimento de software e manufatura digital; e o <strong>Alttab Studio</strong>, nossa divisão
+                    criativa dedicada ao
+                    desenvolvimento de games, produção de conteúdo para streaming e organização de eventos de esports.
+                </p>
+                <p style="margin-top: 20px;">
+                    Com uma abordagem multidisciplinar, fornecemos soluções end-to-end que unem tecnologia, processos e
+                    criatividade
+                    para gerar valor tangvel aos nossos clientes e parceiros.
+                </p>
             </div>
         </div>
     </section>
 
-    <!-- Service 1: Consultoria em TI -->
-    <section class="services" id="servicos">
+    <!-- Services Section - Unified -->
+    <section class="services" id="servicos" style="padding: 80px 5%;">
         <div class="section-header">
-            <span class="section-tag">Solução 1</span>
-            <h2><span class="gradient-text">Consultoria em TI</span></h2>
+            <span class="section-tag">Nossas Soluções</span>
+            <h2>Soluções <span class="gradient-text">AlttabCorp</span></h2>
+            <p>Consultoria especializada em organização de projetos de TI</p>
         </div>
-        
-        <div class="services-grid" style="max-width: 700px; margin: 0 auto;">
-            <div class="service-card fade-in" style="grid-column: 1 / -1;">
-                <div class="service-icon" style="font-size: 48px;">📋</div>
-                <h3>Levantamento de Requisitos</h3>
-                <ul class="service-features">
+
+        <!-- Main Solutions Grid -->
+        <div
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; max-width: 1200px; margin: 50px auto 0;">
+
+            <!-- Solution 1: Consultoria em TI -->
+            <div class="service-card fade-in"
+                style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(99, 102, 241, 0.05) 100%);">
+                <span class="section-tag" style="display: inline-block; margin-bottom: 15px;">Solução 1</span>
+                <div class="service-icon" style="font-size: 48px; margin-bottom: 15px;">📋</div>
+                <h3 style="margin-bottom: 10px;">Consultoria em TI</h3>
+                <p style="font-size: 14px; opacity: 0.8; margin-bottom: 20px;">Levantamento de requisitos e organização
+                    de projetos</p>
+                <ul class="service-features" style="text-align: left;">
                     <li>Elicitação de requisitos com stakeholders</li>
                     <li>Documentação de casos de uso</li>
                     <li>Criação de diagramas e fluxogramas</li>
@@ -90,21 +112,16 @@
                     <li>Matriz de rastreabilidade</li>
                 </ul>
             </div>
-        </div>
-    </section>
 
-    <!-- Service 2: Documentação -->
-    <section class="services" style="background: var(--bg-secondary);">
-        <div class="section-header">
-            <span class="section-tag">Solução 2</span>
-            <h2><span class="gradient-text">Documentação</span></h2>
-        </div>
-        
-        <div class="services-grid" style="max-width: 700px; margin: 0 auto;">
-            <div class="service-card fade-in" style="grid-column: 1 / -1;">
-                <div class="service-icon" style="font-size: 48px;">📄</div>
-                <h3>Documentação Técnica</h3>
-                <ul class="service-features">
+            <!-- Solution 2: Documentação -->
+            <div class="service-card fade-in"
+                style="background: linear-gradient(135deg, rgba(168, 85, 247, 0.1) 0%, rgba(168, 85, 247, 0.05) 100%);">
+                <span class="section-tag" style="display: inline-block; margin-bottom: 15px;">Solução 2</span>
+                <div class="service-icon" style="font-size: 48px; margin-bottom: 15px;">📄</div>
+                <h3 style="margin-bottom: 10px;">Documentação Técnica</h3>
+                <p style="font-size: 14px; opacity: 0.8; margin-bottom: 20px;">Templates profissionais e automação de
+                    documentação</p>
+                <ul class="service-features" style="text-align: left;">
                     <li>Documentação de arquitetura de sistemas</li>
                     <li>Manuais técnicos e operacionais</li>
                     <li>Guias de usuário e quick start</li>
@@ -113,60 +130,24 @@
                     <li>Pipeline CI/CD para documentação</li>
                 </ul>
             </div>
-        </div>
-    </section>
 
-    <!-- Service 3: Low Tickets -->
-    <section class="services">
-        <div class="section-header">
-            <span class="section-tag">Solução 3</span>
-            <h2><span class="gradient-text">Low Tickets</span></h2>
-        </div>
-        
-        <div class="services-grid">
-            <div class="service-card fade-in">
-                <div class="service-icon">📄</div>
-                <h3>Templates de Documentos</h3>
-                <ul class="service-features">
-                    <li>Templates LaTeX profissionais</li>
-                    <li>Modelos Markdown estruturados</li>
-                    <li>Documentação técnica pronta</li>
-                    <li>Manuais e especificações</li>
-                </ul>
-            </div>
-
-            <div class="service-card fade-in">
-                <div class="service-icon">📊</div>
-                <h3>Planilhas & Scripts</h3>
-                <ul class="service-features">
+            <!-- Solution 3: Low Tickets -->
+            <div class="service-card fade-in"
+                style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(59, 130, 246, 0.05) 100%);">
+                <span class="section-tag" style="display: inline-block; margin-bottom: 15px;">Solução 3</span>
+                <div class="service-icon" style="font-size: 48px; margin-bottom: 15px;">🎫</div>
+                <h3 style="margin-bottom: 10px;">Low Tickets</h3>
+                <p style="font-size: 14px; opacity: 0.8; margin-bottom: 20px;">Produtos digitais prontos para uso</p>
+                <ul class="service-features" style="text-align: left;">
+                    <li>Templates LaTeX e Markdown profissionais</li>
                     <li>Planilhas de gestão de projetos</li>
-                    <li>Scripts de automação</li>
-                    <li>Ferramentas de produtividade</li>
-                    <li>Dashboards prontos</li>
+                    <li>Scripts de automação e ferramentas</li>
+                    <li>Packs completos e ebooks de boas práticas</li>
+                    <li>Prompts de IA para documentação</li>
+                    <li>Dashboards e checklists prontos</li>
                 </ul>
             </div>
 
-            <div class="service-card fade-in">
-                <div class="service-icon">📚</div>
-                <h3>Packs & Ebooks</h3>
-                <ul class="service-features">
-                    <li>Pack completo de documentos</li>
-                    <li>Ebooks de boas práticas</li>
-                    <li>Guias e tutoriais</li>
-                    <li>Checklists operacionais</li>
-                </ul>
-            </div>
-
-            <div class="service-card fade-in">
-                <div class="service-icon">🤖</div>
-                <h3>Prompts de IA</h3>
-                <ul class="service-features">
-                    <li>Prompts para documentação</li>
-                    <li>Geração de requisitos</li>
-                    <li>Criação de diagramas</li>
-                    <li>Automação de processos</li>
-                </ul>
-            </div>
         </div>
     </section>
 
@@ -174,125 +155,251 @@
     <section class="ecosystem" id="experiencia" style="background: var(--bg-secondary); padding: 120px 5%;">
         <div class="section-header">
             <span class="section-tag">Ecossistema</span>
-            <h2>Estrutura <span class="gradient-text">Organizacional</span></h2>
-            <p>Integração de vertentes tecnológicas sob a AlttabCorp</p>
+            <h2>Arquitetura do <span class="gradient-text">Ecossistema Alttab</span></h2>
+            <p>Estrutura integrada com vertentes especializadas</p>
         </div>
 
-        <!-- Organizational Graph -->
-        <div class="org-graph">
-            <!-- Connection Lines (SVG) -->
-            <svg class="graph-connections" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet">
-                <line class="connection-line" x1="500" y1="500" x2="500" y2="150" />
-                <line class="connection-line" x1="500" y1="500" x2="850" y2="500" />
-                <line class="connection-line" x1="500" y1="500" x2="500" y2="850" />
-                <line class="connection-line highlight-connection" x1="500" y1="500" x2="150" y2="500" />
-            </svg>
-
-            <!-- Central Node -->
-            <div class="graph-center">
-                <div class="org-node core-node">
-                    <div class="node-logo-wrapper">
-                        <img src="assets/logos/alttabcorp-main.png" alt="AlttabCorp" class="core-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                        <div class="node-icon fallback-icon" style="display: none;">🏢</div>
-                    </div>
-                    <h3>AlttabCorp</h3>
-                    <span>Holding Tecnológica</span>
-                </div>
-            </div>
-
-            <!-- Top Node: Game Dev -->
-            <div class="graph-node graph-top">
-                <div class="org-node branch-node">
-                    <div class="node-logo-wrapper">
-                        <img src="assets/logos/gamedev.png" alt="Game DEV" class="branch-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                        <div class="node-icon fallback-icon" style="display: none;">🎮</div>
-                    </div>
-                    <h4>Game DEV</h4>
-                </div>
-                <div class="graph-subnodes">
-                    <div class="org-subnode">
-                        <div class="subnode-icon">🎨</div>
-                        <span>Alttab Studio</span>
-                    </div>
-                    <div class="org-subnode">
-                        <div class="subnode-icon">📺</div>
-                        <span>Bodescorp Stream</span>
-                    </div>
-                    <div class="org-subnode">
-                        <div class="subnode-icon">🏆</div>
-                        <span>Esports</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Right Node: Alttab 3D -->
-            <div class="graph-node graph-right">
-                <div class="org-node branch-node">
-                    <div class="node-logo-wrapper">
-                        <img src="assets/logos/alttab-3d.png" alt="Alttab 3D" class="branch-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                        <div class="node-icon fallback-icon" style="display: none;">🎨</div>
-                    </div>
-                    <h4>Alttab 3D</h4>
-                </div>
-                <div class="graph-subnodes">
-                    <div class="org-subnode">
-                        <div class="subnode-icon">💰</div>
-                        <span>Orçamento 3D</span>
-                    </div>
-                    <div class="org-subnode">
-                        <div class="subnode-icon">📐</div>
-                        <span>Modelagem</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Bottom Node: Software Dev -->
-            <div class="graph-node graph-bottom">
-                <div class="org-node branch-node">
-                    <div class="node-logo-wrapper">
-                        <img src="assets/logos/software-dev.png" alt="Software DEV" class="branch-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                        <div class="node-icon fallback-icon" style="display: none;">💻</div>
-                    </div>
-                    <h4>Software DEV</h4>
-                </div>
-                <div class="graph-subnodes">
-                    <div class="org-subnode">
-                        <div class="subnode-icon">🌐</div>
-                        <span>Web Apps</span>
-                    </div>
-                    <div class="org-subnode">
-                        <div class="subnode-icon">⚙️</div>
-                        <span>Enterprise</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Left Node: Consultoria (Highlighted) -->
-            <div class="graph-node graph-left highlight-branch">
-                <div class="org-node branch-node highlight-node">
-                    <div class="node-logo-wrapper">
-                        <img src="assets/logos/consultoria-ti.png" alt="Consultoria em TI" class="branch-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                        <div class="node-icon fallback-icon" style="display: none;">📊</div>
-                    </div>
-                    <h4>Consultoria TI</h4>
-                    <span class="highlight-badge">• Você está aqui</span>
-                </div>
-                <div class="graph-subnodes">
-                    <div class="org-subnode highlight-subnode">
-                        <div class="subnode-icon">📚</div>
-                        <span>Documents Repo</span>
-                    </div>
-                    <div class="org-subnode">
-                        <div class="subnode-icon">📋</div>
-                        <span>Requisitos</span>
-                    </div>
-                    <div class="org-subnode">
-                        <div class="subnode-icon">🎫</div>
-                        <span>Low Tickets</span>
-                    </div>
-                </div>
-            </div>
+        <!-- Ecosystem Graph with Vis.js -->
+        <div id="ecosystem-graph"
+            style="width: 100%; height: 700px; background: rgba(0, 0, 0, 0.2); border-radius: 20px; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);">
         </div>
+
+        <style>
+            /* Responsive height for mobile */
+            @media (max-width: 768px) {
+                #ecosystem-graph {
+                    height: 500px !important;
+                }
+            }
+
+            @media (max-width: 480px) {
+                #ecosystem-graph {
+                    height: 450px !important;
+                }
+            }
+        </style>
+
+        <script>
+            // Network container
+            const container = document.getElementById('ecosystem-graph');
+
+            // Detect if mobile
+            const isMobile = window.innerWidth <= 768;
+            const isSmallMobile = window.innerWidth <= 480;
+
+            // Define nodes (organizações)
+            const nodes = new vis.DataSet([
+                // Level 1 - Root
+                {
+                    id: 1,
+                    label: isMobile ? 'AlttabCorp' : 'AlttabCorp\n🌐 Ecossistema Tecnológico',
+                    level: 0,
+                    shape: 'circularImage',
+                    image: 'assets/logos/alttabcorp-main.png',
+                    size: isSmallMobile ? 25 : isMobile ? 30 : 45,
+                    color: {
+                        border: '#6366f1',
+                        background: '#6366f1',
+                        highlight: { border: '#8b5cf6', background: '#8b5cf6' }
+                    },
+                    font: { size: isSmallMobile ? 11 : isMobile ? 13 : 18, color: '#ffffff', face: 'Inter, sans-serif', bold: true },
+                    borderWidth: isMobile ? 3 : 6,
+                    shadow: { enabled: !isMobile, color: 'rgba(99, 102, 241, 0.5)', size: 20, x: 0, y: 8 }
+                },
+
+                // Level 2 - Main Verticals
+                {
+                    id: 2,
+                    label: 'Consultoria TI',
+                    level: 1,
+                    shape: 'dot',
+                    size: isSmallMobile ? 18 : isMobile ? 22 : 35,
+                    color: {
+                        border: '#6366f1',
+                        background: 'linear-gradient(135deg, #6366f1, #4f46e5)',
+                        highlight: { border: '#8b5cf6', background: '#6366f1' }
+                    },
+                    font: { size: isSmallMobile ? 9 : isMobile ? 11 : 15, color: '#ffffff', face: 'Inter, sans-serif', bold: true },
+                    borderWidth: isMobile ? 2 : 4,
+                    shadow: { enabled: !isMobile, color: 'rgba(99, 102, 241, 0.4)', size: 15, x: 0, y: 5 },
+                    title: '• Você está aqui\nLevantamento de requisitos e organização de projetos'
+                },
+                {
+                    id: 3,
+                    label: 'Software Dev',
+                    level: 1,
+                    shape: 'dot',
+                    size: isSmallMobile ? 18 : isMobile ? 22 : 35,
+                    color: {
+                        border: '#6366f1',
+                        background: '#8b5cf6',
+                        highlight: { border: '#a855f7', background: '#8b5cf6' }
+                    },
+                    font: { size: isSmallMobile ? 9 : isMobile ? 11 : 15, color: '#ffffff', face: 'Inter, sans-serif', bold: true },
+                    borderWidth: isMobile ? 2 : 4,
+                    shadow: { enabled: !isMobile, color: 'rgba(139, 92, 246, 0.4)', size: 15, x: 0, y: 5 },
+                    title: 'Desenvolvimento de software'
+                },
+                {
+                    id: 4,
+                    label: 'Alttab Studio',
+                    level: 1,
+                    shape: 'circularImage',
+                    image: 'assets/logos/gamedev.png',
+                    size: isSmallMobile ? 18 : isMobile ? 22 : 35,
+                    color: {
+                        border: '#8b5cf6',
+                        background: '#a855f7',
+                        highlight: { border: '#c084fc', background: '#a855f7' }
+                    },
+                    font: { size: isSmallMobile ? 9 : isMobile ? 11 : 15, color: '#ffffff', face: 'Inter, sans-serif', bold: true },
+                    borderWidth: isMobile ? 2 : 4,
+                    shadow: { enabled: !isMobile, color: 'rgba(168, 85, 247, 0.4)', size: 15, x: 0, y: 5 },
+                    title: 'Game Development'
+                },
+
+                // Level 3 - Studio Subdivisions
+                {
+                    id: 5,
+                    label: 'Bodescorp Stream',
+                    level: 2,
+                    shape: 'circularImage',
+                    image: 'assets/logos/bodescorp-stream.png',
+                    size: isSmallMobile ? 16 : isMobile ? 18 : 30,
+                    color: {
+                        border: '#c084fc',
+                        background: '#c084fc',
+                        highlight: { border: '#d8b4fe', background: '#c084fc' }
+                    },
+                    font: { size: isSmallMobile ? 8 : isMobile ? 10 : 14, color: '#ffffff', face: 'Inter, sans-serif' },
+                    borderWidth: isMobile ? 2 : 3,
+                    shadow: { enabled: !isMobile, color: 'rgba(192, 132, 252, 0.3)', size: 12, x: 0, y: 4 },
+                    title: 'Streaming'
+                },
+                {
+                    id: 6,
+                    label: 'Alttab Esports',
+                    level: 2,
+                    shape: 'circularImage',
+                    image: 'assets/logos/alttab-esports.png',
+                    size: isSmallMobile ? 16 : isMobile ? 18 : 30,
+                    color: {
+                        border: '#d8b4fe',
+                        background: '#d8b4fe',
+                        highlight: { border: '#e9d5ff', background: '#d8b4fe' }
+                    },
+                    font: { size: isSmallMobile ? 8 : isMobile ? 10 : 14, color: '#ffffff', face: 'Inter, sans-serif' },
+                    borderWidth: isMobile ? 2 : 3,
+                    shadow: { enabled: !isMobile, color: 'rgba(216, 180, 254, 0.3)', size: 12, x: 0, y: 4 },
+                    title: 'Competitivo'
+                },
+                {
+                    id: 7,
+                    label: 'Impressão 3D',
+                    level: 2,
+                    shape: 'dot',
+                    size: isSmallMobile ? 16 : isMobile ? 18 : 30,
+                    color: {
+                        border: '#a78bfa',
+                        background: '#c084fc',
+                        highlight: { border: '#c084fc', background: '#a78bfa' }
+                    },
+                    font: { size: isSmallMobile ? 8 : isMobile ? 10 : 14, color: '#ffffff', face: 'Inter, sans-serif' },
+                    borderWidth: isMobile ? 2 : 3,
+                    shadow: { enabled: !isMobile, color: 'rgba(167, 139, 250, 0.3)', size: 12, x: 0, y: 4 },
+                    title: 'Manufatura Digital'
+                }
+            ]);
+
+            // Define edges (conexões)
+            const edges = new vis.DataSet([
+                // Root to Level 2 (solid lines)
+                { from: 1, to: 2, color: { color: 'rgba(99, 102, 241, 0.6)', highlight: 'rgba(99, 102, 241, 0.9)' }, width: 3, smooth: { type: 'cubicBezier', roundness: 0.3 } },
+                { from: 1, to: 3, color: { color: 'rgba(99, 102, 241, 0.5)', highlight: 'rgba(99, 102, 241, 0.8)' }, width: 3, smooth: { type: 'cubicBezier', roundness: 0.3 } },
+                { from: 1, to: 4, color: { color: 'rgba(139, 92, 246, 0.5)', highlight: 'rgba(139, 92, 246, 0.8)' }, width: 3, smooth: { type: 'cubicBezier', roundness: 0.3 } },
+
+                // Studio to Level 3 (dashed lines)
+                { from: 4, to: 5, color: { color: 'rgba(168, 85, 247, 0.5)', highlight: 'rgba(168, 85, 247, 0.8)' }, width: 2.5, dashes: [8, 4], smooth: { type: 'cubicBezier', roundness: 0.3 } },
+                { from: 4, to: 6, color: { color: 'rgba(168, 85, 247, 0.5)', highlight: 'rgba(168, 85, 247, 0.8)' }, width: 2.5, dashes: [8, 4], smooth: { type: 'cubicBezier', roundness: 0.3 } },
+                { from: 4, to: 7, color: { color: 'rgba(168, 85, 247, 0.5)', highlight: 'rgba(168, 85, 247, 0.8)' }, width: 2.5, dashes: [8, 4], smooth: { type: 'cubicBezier', roundness: 0.3 } }
+            ]);
+
+            // Network data
+            const data = { nodes: nodes, edges: edges };
+
+            // Network options (responsive)
+            const options = {
+                layout: {
+                    hierarchical: {
+                        enabled: true,
+                        direction: 'UD',        // Top to bottom
+                        sortMethod: 'directed',
+                        nodeSpacing: isSmallMobile ? 60 : isMobile ? 100 : 220,
+                        levelSeparation: isSmallMobile ? 100 : isMobile ? 130 : 250,
+                        treeSpacing: isSmallMobile ? 80 : isMobile ? 120 : 250,
+                        blockShifting: true,
+                        edgeMinimization: true
+                    }
+                },
+                physics: {
+                    enabled: false  // Disable physics for stable layout
+                },
+                interaction: {
+                    hover: false,
+                    zoomView: false,
+                    tooltipDelay: 100,
+                    dragView: false,
+                    dragNodes: false,
+                    selectable: false,
+                    navigationButtons: false,
+                    keyboard: false
+                },
+                nodes: {
+                    shape: 'dot',
+                    scaling: {
+                        min: isMobile ? 10 : 20,
+                        max: isMobile ? 30 : 50,
+                        label: {
+                            enabled: true,
+                            min: isMobile ? 8 : 12,
+                            max: isMobile ? 12 : 18
+                        }
+                    }
+                },
+                edges: {
+                    smooth: {
+                        enabled: true,
+                        type: 'cubicBezier',
+                        roundness: isMobile ? 0.2 : 0.3
+                    },
+                    arrows: {
+                        to: { enabled: false }
+                    },
+                    width: isMobile ? 2 : undefined
+                }
+            };
+
+            // Initialize network
+            const network = new vis.Network(container, data, options);
+
+            // Add click event
+            network.on('click', function (params) {
+                if (params.nodes.length > 0) {
+                    const nodeId = params.nodes[0];
+                    console.log('Clicked node:', nodeId);
+                    // You can add navigation or modal logic here
+                }
+            });
+
+            // Add hover effects
+            network.on('hoverNode', function (params) {
+                container.style.cursor = 'pointer';
+            });
+
+            network.on('blurNode', function (params) {
+                container.style.cursor = 'default';
+            });
+        </script>
 
         <!-- Main Site Link -->
         <div class="ecosystem-cta">
@@ -309,7 +416,7 @@
             <h2>Documents <span class="gradient-text">Repository</span></h2>
             <p>Sistema completo de documentação técnica da AlttabCorp</p>
         </div>
-        
+
         <div class="services-grid" style="max-width: 800px; margin: 0 auto;">
             <div class="service-card fade-in" style="grid-column: 1 / -1;">
                 <div class="service-icon" style="font-size: 48px;">📚</div>
@@ -326,7 +433,8 @@
                     <li>📖 Documentação completa</li>
                 </ul>
                 <div style="margin-top: 20px;">
-                    <a href="https://github.com/Alttabcorp/Documents" target="_blank" class="cta-button" style="display: inline-block; padding: 12px 32px; font-size: 16px;">
+                    <a href="https://github.com/Alttabcorp/Documents" target="_blank" class="cta-button"
+                        style="display: inline-block; padding: 12px 32px; font-size: 16px;">
                         📂 Ver Repositório no GitHub
                     </a>
                 </div>
@@ -349,22 +457,35 @@
     <footer>
         <div class="footer-content">
             <div class="footer-about">
-                <h3 class="gradient-text">AlttabCorp</h3>
+                <img src="assets/logos/alttabcorp-main.png" alt="AlttabCorp"
+                    style="height: 100px; width: auto;">
                 <p>
                     Consultoria em TI • Documentação • Low Tickets
                 </p>
                 <div class="social-links">
                     <a href="https://www.linkedin.com/company/alttab-corp" target="_blank" aria-label="LinkedIn">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                        </svg>
                     </a>
                     <a href="https://github.com/Alttabcorp" target="_blank" aria-label="GitHub">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                        </svg>
                     </a>
                     <a href="https://www.facebook.com/AlttabCorp/" target="_blank" aria-label="Facebook">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
                     </a>
                     <a href="https://www.instagram.com/alttabcorp" target="_blank" aria-label="Instagram">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+                        </svg>
                     </a>
                 </div>
             </div>
@@ -406,4 +527,5 @@
     <!-- Scripts -->
     <script src="js/main.js"></script>
 </body>
+
 </html>

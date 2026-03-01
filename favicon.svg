@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="hexGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background hexagon -->
+  <polygon points="50,5 90,27.5 90,72.5 50,95 10,72.5 10,27.5" 
+           fill="url(#hexGradient)" 
+           stroke="#ffffff" 
+           stroke-width="3"/>
+  
+  <!-- Inner hexagon -->
+  <polygon points="50,20 75,35 75,65 50,80 25,65 25,35" 
+           fill="none" 
+           stroke="#ffffff" 
+           stroke-width="4"/>
+  
+  <!-- "A" letter stylized -->
+  <text x="50" y="68" 
+        font-family="Arial, sans-serif" 
+        font-size="48" 
+        font-weight="bold" 
+        text-anchor="middle" 
+        fill="#ffffff">A</text>
+</svg>
